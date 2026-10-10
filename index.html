@@ -1,0 +1,873 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#06122a">
+<title>KULZZY RADIO NETWORK | PARTNERSHIP PROGRAMME</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #06122a;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: #ffd447;
+  text-decoration: none;
+}
+
+header {
+  text-align: center;
+  padding: 35px 16px;
+  background: linear-gradient(145deg, #06122a, #16345d);
+  border-bottom: 3px solid #ffd447;
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  color: #ffd447;
+  font-size: clamp(26px, 6vw, 43px);
+  margin: 10px 0;
+}
+
+header p {
+  max-width: 750px;
+  margin: 10px auto;
+}
+
+.tagline {
+  color: #ffd447;
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px;
+  background: #081831;
+  border-bottom: 1px solid #ffd447;
+}
+
+nav a {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border: 1px solid #ffd447;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 14px 40px;
+}
+
+.hero {
+  text-align: center;
+  background: #10264b;
+  border: 1px solid #ffd447;
+  border-radius: 18px;
+  padding: 25px 16px;
+  margin-bottom: 30px;
+}
+
+.hero .icon {
+  font-size: 48px;
+}
+
+h2 {
+  color: #ffd447;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+h3 {
+  color: #ffeb83;
+  margin-bottom: 8px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+section {
+  margin: 32px 0;
+  scroll-margin-top: 80px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.section-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffd447;
+  color: #06122a;
+  border-radius: 12px;
+  font-size: 26px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #10264b;
+  border: 1px solid rgba(255,212,71,.4);
+  border-radius: 15px;
+  padding: 18px;
+}
+
+.card-icon {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.card p, .card li {
+  font-size: 14px;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin: 7px 0;
+}
+
+.highlight {
+  background: rgba(255,212,71,.08);
+  border-left: 4px solid #ffd447;
+  padding: 14px;
+  margin: 14px 0;
+  border-radius: 0 10px 10px 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid #ffd447;
+  border-radius: 12px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 500px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,212,71,.3);
+  font-size: 13px;
+  vertical-align: top;
+}
+
+th {
+  color: #ffd447;
+  background: #16345d;
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  background: #10264b;
+  border: 1px solid rgba(255,212,71,.4);
+  border-radius: 12px;
+  padding: 16px 16px 16px 58px;
+  margin: 12px 0;
+}
+
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffd447;
+  color: #06122a;
+  font-weight: bold;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.button {
+  display: inline-block;
+  text-align: center;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid #ffd447;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.primary {
+  color: #06122a;
+  background: #ffd447;
+}
+
+.secondary {
+  color: #ffd447;
+  background: transparent;
+}
+
+.agreement {
+  background: #081831;
+  border: 1px dashed #ffd447;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.agreement h3 {
+  margin-top: 18px;
+}
+
+footer {
+  background: #040c1c;
+  border-top: 3px solid #ffd447;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer h2 {
+  font-size: 22px;
+}
+
+.small {
+  color: #b9c5da;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px 11px 30px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+
+@media print {
+  nav, .button-row {
+    display: none;
+  }
+
+  body, header, footer, .hero, .card, .agreement, .step {
+    background: white !important;
+    color: black !important;
+  }
+
+  h1, h2, h3, p, li {
+    color: black !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👑</div>
+  <p><strong>KULZZY RADIO NETWORK</strong></p>
+  <h1>PARTNERSHIP PROGRAMME</h1>
+  <p>
+    Join us to celebrate lives, create opportunities,
+    support meaningful activities and build a growing
+    celebration community across Africa and around the world.
+  </p>
+  <div class="tagline">CELEBRATING LIVES EVERYDAY</div>
+</header>
+
+<nav>
+  <a href="#about">About Us</a>
+  <a href="#vision">Our Vision</a>
+  <a href="#partners">Partners</a>
+  <a href="#contributions">Contributions</a>
+  <a href="#benefits">Benefits</a>
+  <a href="#process">How to Join</a>
+  <a href="#agreement">Agreement</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+<div class="hero">
+  <div class="icon">🤝🌍</div>
+  <h2>Let's Build Something Meaningful Together</h2>
+  <p>
+    We welcome individuals, businesses, organisations,
+    sponsors, creators and supporters who want to contribute
+    to specific Kulzzy Radio Network activities.
+  </p>
+  <div class="button-row">
+    <a class="button primary" href="#process">BECOME A PARTNER</a>
+    <a class="button secondary" href="#contributions">EXPLORE CONTRIBUTIONS</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-title">
+    <div class="section-icon">📻</div>
+    <h2>1. About Kulzzy Radio Network</h2>
+  </div>
+
+  <p>
+    Kulzzy Radio Network is an online radio and celebration
+    community built around recognising people, sharing positive
+    moments, connecting audiences and creating opportunities
+    for individuals and businesses.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">🎂</div>
+      <h3>Celebration Services</h3>
+      <p>Celebrate birthdays, achievements, special occasions and important milestones.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎙️</div>
+      <h3>Media & Interviews</h3>
+      <p>Provide opportunities for conversations, storytelling, interviews and publicity.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🌍</div>
+      <h3>Community Building</h3>
+      <p>Connect people, businesses, supporters and celebration communities.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">💡</div>
+      <h3>Digital Innovation</h3>
+      <p>Develop digital services and experiences that support the network's activities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="vision">
+  <div class="section-title">
+    <div class="section-icon">🚀</div>
+    <h2>2. Our Vision & Mission</h2>
+  </div>
+
+  <div class="card">
+    <h3>🌟 Our Vision</h3>
+    <p>
+      To build a leading celebration community that connects
+      people across Africa and around the world.
+    </p>
+
+    <hr>
+
+    <h3>❤️ Our Mission</h3>
+    <p>
+      To celebrate lives, recognise achievements, create
+      meaningful connections and provide opportunities for
+      people and businesses through media, technology and community.
+    </p>
+
+    <hr>
+
+    <h3>🤝 Our Partnership Principle</h3>
+    <p>
+      Every partnership should have a clear purpose, agreed
+      responsibilities, transparent expectations and a fair
+      understanding of what each party contributes and receives.
+    </p>
+  </div>
+</section>
+
+<section id="partners">
+  <div class="section-title">
+    <div class="section-icon">🧩</div>
+    <h2>3. Partnership Categories</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">💰</div>
+      <h3>Funding Partners</h3>
+      <p>Support an agreed programme, campaign, event or development project financially.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏢</div>
+      <h3>Business Partners</h3>
+      <p>Collaborate on specific commercial activities, products, services or campaigns.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎁</div>
+      <h3>Prize & Product Partners</h3>
+      <p>Provide gifts, prizes, products, vouchers or services for approved activities.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🛠️</div>
+      <h3>Technical Partners</h3>
+      <p>Contribute software, technology, equipment, technical knowledge or development skills.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📢</div>
+      <h3>Publicity Partners</h3>
+      <p>Help promote agreed activities through media, communities and publicity channels.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎯</div>
+      <h3>Project Partners</h3>
+      <p>Work with Kulzzy on a defined project with specific goals and responsibilities.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🧠</div>
+      <h3>Skills & Services Partners</h3>
+      <p>Contribute professional skills such as design, production, marketing, consulting or logistics.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🔗</div>
+      <h3>Referral & Network Partners</h3>
+      <p>Introduce potential customers, supporters, sponsors or useful business connections.</p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <strong>Important:</strong> A partnership may cover one activity
+    only. Becoming a partner does not automatically grant ownership
+    of Kulzzy Radio Network, its name, its platforms or its other
+    activities.
+  </div>
+</section>
+
+<section id="contributions">
+  <div class="section-title">
+    <div class="section-icon">🎁</div>
+    <h2>4. What Partners Can Contribute</h2>
+  </div>
+
+  <p>
+    Contributions are discussed and agreed according to the
+    particular project. There is no single contribution type
+    required for every partner.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Contribution Type</th>
+          <th>Examples</th>
+          <th>How It Is Agreed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Financial support</td>
+          <td>Project funding, sponsorship or an agreed budget</td>
+          <td>Amount, purpose and payment schedule</td>
+        </tr>
+        <tr>
+          <td>Products and prizes</td>
+          <td>Gifts, merchandise, vouchers or equipment</td>
+          <td>Items, quantity, delivery and conditions</td>
+        </tr>
+        <tr>
+          <td>Professional services</td>
+          <td>Design, production, marketing or logistics</td>
+          <td>Scope, deadlines and deliverables</td>
+        </tr>
+        <tr>
+          <td>Publicity</td>
+          <td>Promotion, referrals and audience outreach</td>
+          <td>Channels, campaign period and agreed tasks</td>
+        </tr>
+        <tr>
+          <td>Technology</td>
+          <td>Software, technical support or digital tools</td>
+          <td>Access, ownership, support and duration</td>
+        </tr>
+        <tr>
+          <td>Business connections</td>
+          <td>Introductions to sponsors or prospective customers</td>
+          <td>Referral process and any agreed compensation</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="highlight">
+    All contributions should be voluntary or contractually agreed,
+    clearly documented and appropriate to the activity. No
+    contribution guarantees profit, audience numbers or future
+    business results.
+  </div>
+</section>
+
+<section id="benefits">
+  <div class="section-title">
+    <div class="section-icon">🏆</div>
+    <h2>5. Partner Benefits</h2>
+  </div>
+
+  <p>
+    Benefits depend on the partner's contribution, the activity,
+    available resources and the terms agreed before work begins.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon">📣</div>
+      <h3>Recognition</h3>
+      <p>Credit or acknowledgement for the partner's contribution, where agreed.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎙️</div>
+      <h3>Media Exposure</h3>
+      <p>Possible mention, interview, campaign feature or promotional placement.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <h3>Collaboration</h3>
+      <p>Opportunities to work together on defined projects or activities.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🛍️</div>
+      <h3>Product Promotion</h3>
+      <p>Agreed opportunities to showcase relevant products or services.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🌐</div>
+      <h3>Networking</h3>
+      <p>Potential introductions and relationship-building opportunities.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h3>Project Updates</h3>
+      <p>Relevant updates about the activity and agreed deliverables.</p>
+    </div>
+  </div>
+
+  <p class="small">
+    Benefits are not automatic. Specific promotional placements,
+    financial returns, exclusivity, access and deliverables must
+    be expressly agreed in writing.
+  </p>
+</section>
+
+<section id="process">
+  <div class="section-title">
+    <div class="section-icon">📝</div>
+    <h2>6. How to Become a Partner</h2>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <h3>Express Your Interest</h3>
+      <p>Tell Kulzzy Radio which activity or project interests you.</p>
+    </div>
+
+    <div class="step">
+      <h3>Explain Your Contribution</h3>
+      <p>Describe your proposed funding, products, skills, services, publicity or other support.</p>
+    </div>
+
+    <div class="step">
+      <h3>Discuss the Arrangement</h3>
+      <p>Agree on the purpose, scope, responsibilities, timeline and expected benefits.</p>
+    </div>
+
+    <div class="step">
+      <h3>Review the Written Terms</h3>
+      <p>Confirm ownership, payment terms, permissions, responsibilities and any applicable conditions.</p>
+    </div>
+
+    <div class="step">
+      <h3>Confirm the Partnership</h3>
+      <p>Both parties approve the terms before the partnership activity begins.</p>
+    </div>
+
+    <div class="step">
+      <h3>Deliver and Review</h3>
+      <p>Carry out the agreed tasks and review the outcome at the appropriate time.</p>
+    </div>
+  </div>
+</section>
+
+<section id="responsibilities">
+  <div class="section-title">
+    <div class="section-icon">⚖️</div>
+    <h2>7. Responsibilities & Protection</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>👑 Kulzzy Radio Network</h3>
+      <ul>
+        <li>Define the approved activity and its scope.</li>
+        <li>Communicate agreed responsibilities and deliverables.</li>
+        <li>Use partner contributions for the agreed purpose.</li>
+        <li>Provide the benefits or recognition specifically promised.</li>
+        <li>Protect confidential information as agreed.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🤝 The Partner</h3>
+      <ul>
+        <li>Provide the agreed contribution on time.</li>
+        <li>Supply accurate information and authorised materials.</li>
+        <li>Respect Kulzzy's brand and intellectual property.</li>
+        <li>Follow agreed campaign and communication rules.</li>
+        <li>Obtain permission for any content or assets supplied.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <strong>Ownership and independence:</strong> Unless a separate
+    written agreement expressly states otherwise, the partnership
+    concerns only the activity identified in that agreement.
+    It does not transfer ownership of Kulzzy Radio Network or
+    grant control over unrelated activities, platforms or assets.
+  </div>
+</section>
+
+<section id="agreement">
+  <div class="section-title">
+    <div class="section-icon">📄</div>
+    <h2>8. Draft Partnership Agreement Framework</h2>
+  </div>
+
+  <div class="agreement">
+    <p>
+      <strong>Document status:</strong> Draft framework for discussion.
+      Complete and review it before signing.
+    </p>
+
+    <h3>1. Parties</h3>
+    <p>
+      This agreement is between Kulzzy Radio Network ("Kulzzy")
+      and the partner identified below.
+    </p>
+    <p>Partner's legal name: __________________________</p>
+    <p>Partner's contact details: _______________________</p>
+
+    <h3>2. Purpose and Scope</h3>
+    <p>
+      The partnership is for this specific activity or project:
+      ______________________________________________
+    </p>
+
+    <h3>3. Contribution</h3>
+    <p>
+      The partner will contribute the following money, products,
+      services, skills, equipment or other agreed support:
+      ______________________________________________
+    </p>
+    <p>
+      Agreed value, if applicable: ______________________
+    </p>
+    <p>
+      Delivery date or schedule: _______________________
+    </p>
+
+    <h3>4. Responsibilities</h3>
+    <p>
+      Kulzzy's responsibilities: ________________________
+    </p>
+    <p>
+      Partner's responsibilities: ______________________
+    </p>
+
+    <h3>5. Benefits and Deliverables</h3>
+    <p>
+      The specific recognition, promotion, services, products
+      or other benefits agreed for this partnership are:
+      ______________________________________________
+    </p>
+
+    <h3>6. Ownership and Permissions</h3>
+    <p>
+      Each party retains ownership of its pre-existing brand,
+      materials and intellectual property. Any permission to use
+      names, logos, recordings, images or other materials must
+      be specified and authorised.
+    </p>
+
+    <h3>7. Payments and Expenses</h3>
+    <p>
+      Any payments, approved expenses, refunds or compensation
+      must be expressly documented, including the amount,
+      currency, timing and conditions where applicable.
+    </p>
+
+    <h3>8. Duration and Termination</h3>
+    <p>
+      Start date: _________________________________
+    </p>
+    <p>
+      End date or review date: ______________________
+    </p>
+    <p>
+      Either party may request termination under the written
+      conditions agreed by both parties, including how outstanding
+      obligations and contributions will be handled.
+    </p>
+
+    <h3>9. Confidentiality and Disputes</h3>
+    <p>
+      The parties will handle confidential information in accordance
+      with their agreement and applicable law. Any dispute should
+      first be addressed through good-faith discussion, followed
+      by any agreed lawful dispute-resolution process.
+    </p>
+
+    <h3>10. Signatures</h3>
+    <p>Kulzzy Radio Network representative: ______________</p>
+    <p>Signature: __________________ Date: ______________</p>
+    <p>Partner name: _________________________________</p>
+    <p>Signature: __________________ Date: ______________</p>
+  </div>
+
+  <p class="small">
+    This framework is not a substitute for legal advice. The
+    final agreement should be adapted to the actual partnership,
+    applicable Nigerian law and any other relevant jurisdiction.
+  </p>
+</section>
+
+<section id="standards">
+  <div class="section-title">
+    <div class="section-icon">🛡️</div>
+    <h2>9. Partnership Standards</h2>
+  </div>
+
+  <div class="card">
+    <ul>
+      <li>Every partnership must have a clear and documented purpose.</li>
+      <li>Neither party should promise benefits it cannot deliver.</li>
+      <li>Financial contributions and expenses should be documented.</li>
+      <li>Partners must not make unauthorised commitments on behalf of Kulzzy.</li>
+      <li>Use of the Kulzzy name and logo requires appropriate permission.</li>
+      <li>Personal information should be handled responsibly.</li>
+      <li>Any exclusivity, ownership rights or revenue-sharing arrangement must be agreed separately in writing.</li>
+      <li>Partnership participation does not guarantee profit, employment, investment returns or audience growth.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <div class="section-icon">📩</div>
+    <h2>10. Join the Partnership Programme</h2>
+  </div>
+
+  <div class="hero">
+    <div class="icon">🌍🤝</div>
+    <h2>Your Contribution Can Make a Difference</h2>
+    <p>
+      Are you a business owner, sponsor, creator, service provider,
+      technology professional, organisation or supporter?
+    </p>
+    <p>
+      Tell us what you would like to contribute and which
+      Kulzzy Radio activity you would like to support.
+    </p>
+
+    <div class="button-row">
+      <a class="button primary"
+         href="mailto:kulzzyradiofm@gmail.com?subject=Kulzzy%20Radio%20Partnership%20Enquiry">
+        ✉️ EMAIL KULZZY RADIO
+      </a>
+
+      <a class="button secondary"
+         href="https://kulzzy.github.io/app/">
+        🌐 VISIT OUR MAIN SITE
+      </a>
+    </div>
+
+    <p class="small">
+      Email: kulzzyradiofm@gmail.com
+    </p>
+    <p class="small">
+      Website: kulzzy.github.io/app/
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2>KULZZY RADIO NETWORK</h2>
+  <p>CELEBRATING LIVES EVERYDAY</p>
+  <p>Building a celebration community through connection, creativity and collaboration.</p>
+  <p class="small">All partnership arrangements are subject to mutually agreed terms.</p>
+</footer>
+
+</body>
+</html>
